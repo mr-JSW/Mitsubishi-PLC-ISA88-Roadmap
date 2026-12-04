@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "purpose": "가상 이송 장치 교육용 설정 예시",
+  "recipe_id": "DEMO-TRANSFER-A-B",
+  "recipe_version": "1.0",
+  "operation": "TransferCarrier",
+  "parameters": {
+    "source_station": "A",
+    "target_station": "B",
+    "response_timeout_ms": 2000
+  },
+  "notes": "장치 파라미터나 실제 설비 운전 권고값이 아닙니다. 출력 주소와 모션 설정은 포함하지 않습니다."
+}

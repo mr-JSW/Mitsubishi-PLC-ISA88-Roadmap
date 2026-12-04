@@ -1,0 +1,55 @@
+{
+  "reviewed_at": "2026-12-04",
+  "track": "Mitsubishi MELSEC iQ-R / GX Works3",
+  "verification": {
+    "ide_build": "not_run",
+    "simulation": "not_run",
+    "hardware": "not_run",
+    "scope": "Original educational roadmap; not a standards conformance assessment"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "ISA-88 Series of Standards",
+      "publisher": "International Society of Automation",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-88-standards",
+      "access": "public_series_overview_read",
+      "supports": ["Batch control scope", "Identification of Part 1 Models and Terminology", "Machine and Unit States technical report is described as an implementation example"],
+      "limitations": "Licensed standard text was not read. No conformance or certification is claimed."
+    },
+    {
+      "id": "S2",
+      "title": "MELSEC iQ-R Programming Manual (Program Design)",
+      "publisher": "Mitsubishi Electric",
+      "document_number": "SH-081265ENG-R",
+      "url": "https://dl.mitsubishielectric.com/dl/fa/document/manual/plc/sh081265eng/sh081265engr.pdf",
+      "access": "full_pdf_text_read",
+      "supports": ["FUN and FB distinction: sections 3.2 and 3.3", "FB instances have separate internal states: printed page 21", "Label classes VAR_INPUT, VAR_OUTPUT, VAR_IN_OUT and internal classes: printed page 21", "Ladder program execution order: printed page 46", "ST language: chapter 6, printed page 51 onward", "FBD/LD execution order: printed page 81"],
+      "limitations": "Roadmap interfaces and state handling are original design proposals, not vendor-certified implementation examples."
+    },
+    {
+      "id": "S3",
+      "title": "MELSEC iQ-R Programmable Controller CPU Module User's Manual",
+      "publisher": "Mitsubishi Electric",
+      "document_number": "SH-082488ENG",
+      "catalog_revision": "J",
+      "catalog_publication": "2026-10",
+      "url": "https://www.mitsubishielectric.com/fa/download/search.page?kisyu=%2Fplcr&mode=manual",
+      "access": "official_catalog_read_latest_pdf_unavailable_in_review_tool",
+      "supports": ["Current manual identity for R32CPU", "Official statement of consolidation of SH-081263ENG and SH-081264ENG"],
+      "limitations": "First-scan device addresses, latch details and multiple-CPU timing details are assigned as manual-verification tasks; latest PDF sections and page numbers were not verified."
+    },
+    {
+      "id": "S4",
+      "title": "GX Works3 Operating Manual",
+      "publisher": "Mitsubishi Electric",
+      "document_number": "SH-081215ENG",
+      "catalog_revision": "AV",
+      "catalog_publication": "2026-10",
+      "url": "https://www.mitsubishielectric.com/fa/download/search.page?kisyu=%2Fplceng&mode=manual",
+      "access": "official_catalog_read_latest_pdf_unavailable_in_review_tool",
+      "supports": ["Official engineering-tool manual identity and catalog revision"],
+      "limitations": "Detailed initial-value behavior must be checked against the installed tool and target CPU manual; no unverified page number is asserted."
+    }
+  ]
+}

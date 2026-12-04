@@ -1,0 +1,3 @@
+State,Event,Permissive,EntryAction,CyclicAction,CompletionCondition,TimeoutCondition,NextState,DataRetention,Priority,TestId,VerificationStatus
+Idle,새Start요청,장치준비AND목적지사용가능,실행설정확정,없음,수락확인,해당없음,Running,RequestId와실행설정유지,명세필요,T01,미수행
+Running,장치완료,정지확인AND목적지도착,없음,실제피드백감시,전체완료조건확인,제한시간초과,Complete또는실패처리,결과를상위확인까지유지,명세필요,T05,미수행

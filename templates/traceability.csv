@@ -1,0 +1,2 @@
+RequirementId,OriginalFunction,CodeLocator,ProcessMeaning,ProcedureMeaning,EquipmentResponsibility,CommandOwner,StatusOwner,OutputOwner,TestIds,Evidence,Status
+REQ-001,가상A-B이송,작성필요,운반체위치이동,이송기능요청과완료확인,가상이송모듈,Sequence,TransferFunction,DriveModule,T01;T02;T05,미확인,설계예시

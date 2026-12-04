@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ISA-88 기반 PLC 로직 설계를 위한 한국어 학습 로드맵. 기존 로직 분석부터 AB PLC와 Mitsubishi PLC의 구현·검증까지.">
+  <title>ISA-88 PLC 로드맵</title>
+  <link rel="stylesheet" href="assets/roadmap.css">
+  <script src="assets/roadmap-data.js" defer></script>
+  <script src="assets/roadmap.js" defer></script>
+</head>
+<body data-default-track="mitsubishi">
+  <a class="skip-link" href="#roadmap">로드맵으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">88</span><span>PLC ENGINEERING ROADMAP</span></div>
+    <a href="README.md" class="text-link">학습 가이드 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow">분석에서 설계로, 설계에서 검증으로</p><h1 id="page-title">ISA-88로<br>PLC 로직을 설계하는 길</h1><p class="lead">기존 코드를 읽는 것부터 시작합니다.<br>장비와 절차를 나누고, 작은 기능을 구현한 뒤 고장과 복구까지 확인하세요.</p></div>
+      <div class="intro-note"><span class="note-index">학습 기준</span><p><strong>표준의 모델</strong>과<br><strong>프로젝트의 구현 규칙</strong>을<br>구분합니다.</p><p class="small">일반 교육용 설계입니다.<br>표준 적합성 인증이나 검증된 운전 프로그램을 뜻하지 않습니다.</p></div>
+    </section>
+    <section class="workspace" aria-label="로드맵 학습">
+      <div class="workspace-top">
+        <div class="track-switch" role="group" aria-label="PLC 트랙 선택"><button type="button" data-track="ab" aria-pressed="true">AB PLC <span>Studio 5000</span></button><button type="button" data-track="mitsubishi" aria-pressed="false">Mitsubishi PLC <span>GX Works3</span></button></div>
+        <div class="progress-group"><div><span id="progress-label">학습 진행</span><strong id="progress-count">0 / 0</strong></div><progress id="progress" value="0" max="1" aria-labelledby="progress-label"></progress></div>
+      </div>
+      <div class="toolbar">
+        <label class="search-label"><span>주제 검색</span><input id="search" type="search" placeholder="예: Phase, 초기화, 통신" autocomplete="off"></label>
+        <label><span>학습 우선순위</span><select id="priority"><option value="all">전체 주제</option><option value="required">필수</option><option value="recommended">권장</option><option value="optional">선택</option></select></label>
+        <label><span>진행 상태</span><select id="status"><option value="all">전체 상태</option><option value="incomplete">학습 전</option><option value="complete">완료</option></select></label>
+      </div>
+      <div class="map-heading"><p id="track-subtitle"></p><p><span class="legend-dot required"></span> 필수 <span class="legend-dot recommended"></span> 권장 <span class="legend-dot optional"></span> 선택</p></div>
+      <div class="learning-layout">
+        <section id="roadmap" class="roadmap" aria-label="단계별 학습 주제" tabindex="-1"></section>
+        <aside id="detail" class="detail" aria-label="선택한 주제 상세"></aside>
+      </div>
+      <p id="result-message" class="result-message" role="status" aria-live="polite"></p>
+      <div class="save-bar"><div><strong>진행 기록은 이 브라우저에 저장됩니다.</strong><p>다른 PC로 옮기거나 브라우저 데이터를 삭제하기 전 JSON 파일로 내보내세요.</p></div><div class="save-actions"><button id="export" type="button">진행 내보내기</button><button id="import" type="button">진행 가져오기</button><button id="reset" type="button" class="danger">현재 트랙 초기화</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></div>
+    </section>
+    <section class="closing"><h2>다음 단계는 코드보다 명세입니다.</h2><p>노드를 선택해 작업과 완료 기준을 확인한 뒤, 설계 결과와 시험 증거를 남기세요. 샘플과 상태 이름은 학습용이며 실제 CPU·IDE·장비 조건에서 별도 확인해야 합니다.</p><div><a id="track-guide" href="docs/ab-track.md">트랙별 상세 가이드</a><a href="common/isa88-foundations.md">ISA-88 공통 기초</a><a href="common/verification.md">검증 체크리스트</a></div></section>
+  </main>
+  <footer>ISA-88 PLC ROADMAP <span>자료 확인 기준: <time datetime="2026-12-04">2026.12.04</time></span></footer>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1530" viewBox="0 0 1600 1530" role="img" aria-labelledby="title desc"><title id="title">미쓰비시 PLC ISA-88 로드맵</title><desc id="desc">6개 학습 단계를 따라 기초, 모델, 구조, 절차, 구현과 검증을 학습하는 로드맵입니다.</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#78838E"/></marker></defs><g font-family="Malgun Gothic,Noto Sans KR,Apple SD Gothic Neo,sans-serif"><rect width="1600" height="1530" fill="white"/><rect width="1600" height="12" fill="#B31324"/>
+<text x="65" y="58" fill="#647280" font-size="17" font-weight="700">PLC ENGINEERING ROADMAP</text>
+<text x="65" y="125" fill="#20313E" font-size="42" font-weight="700">미쓰비시 PLC ISA-88 로드맵</text>
+<text x="65" y="170" fill="#647280" font-size="22" font-weight="400">MELSEC iQ-R · GX Works3 / 기존 로직 분석부터 구조 설계와 검증까지</text>
+<text x="65" y="210" fill="#647280" font-size="17" font-weight="400">필수: 빨강   권장: 파랑   선택: 회색</text>
+<rect x="48" y="250" width="1504" height="165" rx="4" fill="#F7F9FA"/>
+<path d="M 170,375 L 170,441" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="265" width="210" height="112" rx="3" fill="#F5B16A" stroke="#20313E"/>
+<text x="87" y="300" fill="#20313E" font-size="17" font-weight="700">01</text>
+<text x="87" y="343" fill="#20313E" font-size="27" font-weight="700">기초</text>
+<path d="M 275,320 L 330,320" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,262 L 330,320" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,320 L 351,320" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="360" y="272" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="360" y="272" width="5" height="112" fill="#B31324"/>
+<text x="380" y="299" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="380" y="341" fill="#20313E" font-size="21" font-weight="700">PLC 스캔과 데이터의 수명</text>
+</g></a>
+<path d="M 330,262 L 930,262" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 930,262 L 930,272" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="755" y="272" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="755" y="272" width="5" height="112" fill="#B31324"/>
+<text x="775" y="299" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="775" y="341" fill="#20313E" font-size="21" font-weight="700">적용 범위와 학습 설비 정하기</text>
+</g></a>
+<rect x="48" y="435" width="1504" height="165" rx="4" fill="#FFFFFF"/>
+<path d="M 170,560 L 170,626" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="450" width="210" height="112" rx="3" fill="#F5B16A" stroke="#20313E"/>
+<text x="87" y="485" fill="#20313E" font-size="17" font-weight="700">02</text>
+<text x="87" y="528" fill="#20313E" font-size="27" font-weight="700">모델</text>
+<path d="M 275,505 L 330,505" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,447 L 330,505" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,505 L 351,505" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="360" y="457" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="360" y="457" width="5" height="112" fill="#B31324"/>
+<text x="380" y="484" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="380" y="526" fill="#20313E" font-size="21" font-weight="700">세 가지 모델 구분하기</text>
+</g></a>
+<path d="M 330,447 L 930,447" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 930,447 L 930,457" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="755" y="457" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="755" y="457" width="5" height="112" fill="#B31324"/>
+<text x="775" y="484" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="775" y="526" fill="#20313E" font-size="21" font-weight="700">기존 로직부터 읽기</text>
+</g></a>
+<rect x="48" y="620" width="1504" height="165" rx="4" fill="#F7F9FA"/>
+<path d="M 170,745 L 170,811" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="635" width="210" height="112" rx="3" fill="#F5B16A" stroke="#20313E"/>
+<text x="87" y="670" fill="#20313E" font-size="17" font-weight="700">03</text>
+<text x="87" y="713" fill="#20313E" font-size="27" font-weight="700">구조</text>
+<path d="M 275,690 L 330,690" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,632 L 330,690" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,690 L 351,690" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="360" y="642" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="360" y="642" width="5" height="112" fill="#B31324"/>
+<text x="380" y="669" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="380" y="711" fill="#20313E" font-size="21" font-weight="700">GX Works3 프로그램 실행 구성</text>
+</g></a>
+<path d="M 330,632 L 930,632" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 930,632 L 930,642" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="755" y="642" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="755" y="642" width="5" height="112" fill="#B31324"/>
+<text x="775" y="669" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="775" y="711" fill="#20313E" font-size="21" font-weight="700">장비 기능과 소유권 나누기</text>
+</g></a>
+<path d="M 330,632 L 1325,632" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 1325,632 L 1325,642" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="1150" y="642" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="1150" y="642" width="5" height="112" fill="#B31324"/>
+<text x="1170" y="669" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="1170" y="711" fill="#20313E" font-size="21" font-weight="700">구조체·라벨·FB 인스턴스</text>
+</g></a>
+<rect x="48" y="805" width="1504" height="165" rx="4" fill="#FFFFFF"/>
+<path d="M 170,930 L 170,996" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="820" width="210" height="112" rx="3" fill="#F5B16A" stroke="#20313E"/>
+<text x="87" y="855" fill="#20313E" font-size="17" font-weight="700">04</text>
+<text x="87" y="898" fill="#20313E" font-size="27" font-weight="700">절차</text>
+<path d="M 275,875 L 330,875" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,817 L 330,875" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,875 L 351,875" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="360" y="827" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="360" y="827" width="5" height="112" fill="#B31324"/>
+<text x="380" y="854" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="380" y="896" fill="#20313E" font-size="21" font-weight="700">Phase의 경계와 계약 정하기</text>
+</g></a>
+<path d="M 330,817 L 930,817" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 930,817 L 930,827" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="755" y="827" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="755" y="827" width="5" height="112" fill="#B31324"/>
+<text x="775" y="854" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="775" y="896" fill="#20313E" font-size="21" font-weight="700">상태 전환과 명령 허용표</text>
+</g></a>
+<path d="M 330,817 L 1325,817" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 1325,817 L 1325,827" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="1150" y="827" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="1150" y="827" width="5" height="112" fill="#B31324"/>
+<text x="1170" y="854" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="1170" y="896" fill="#20313E" font-size="21" font-weight="700">Phase 역할의 FB 설계</text>
+</g></a>
+<rect x="48" y="990" width="1504" height="165" rx="4" fill="#F7F9FA"/>
+<path d="M 170,1115 L 170,1181" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="65" y="1005" width="210" height="112" rx="3" fill="#F5B16A" stroke="#20313E"/>
+<text x="87" y="1040" fill="#20313E" font-size="17" font-weight="700">05</text>
+<text x="87" y="1083" fill="#20313E" font-size="27" font-weight="700">구현</text>
+<path d="M 275,1060 L 330,1060" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,1002 L 330,1060" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,1060 L 351,1060" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="360" y="1012" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="360" y="1012" width="5" height="112" fill="#B31324"/>
+<text x="380" y="1039" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="380" y="1081" fill="#20313E" font-size="21" font-weight="700">요청·수락·완료를 연결하기</text>
+</g></a>
+<path d="M 330,1002 L 930,1002" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 930,1002 L 930,1012" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="755" y="1012" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="755" y="1012" width="5" height="112" fill="#B31324"/>
+<text x="775" y="1039" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="775" y="1081" fill="#20313E" font-size="21" font-weight="700">레시피와 장비 제어 분리</text>
+</g></a>
+<rect x="48" y="1175" width="1504" height="165" rx="4" fill="#FFFFFF"/>
+<rect x="65" y="1190" width="210" height="112" rx="3" fill="#F5B16A" stroke="#20313E"/>
+<text x="87" y="1225" fill="#20313E" font-size="17" font-weight="700">06</text>
+<text x="87" y="1268" fill="#20313E" font-size="27" font-weight="700">검증</text>
+<path d="M 275,1245 L 330,1245" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,1187 L 330,1245" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 330,1245 L 351,1245" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="360" y="1197" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="360" y="1197" width="5" height="112" fill="#B31324"/>
+<text x="380" y="1224" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="380" y="1266" fill="#20313E" font-size="21" font-weight="700">중단·고장·재시작 설계</text>
+</g></a>
+<path d="M 330,1187 L 930,1187" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 930,1187 L 930,1197" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="755" y="1197" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="755" y="1197" width="5" height="112" fill="#4D8798"/>
+<text x="775" y="1224" fill="#4D8798" font-size="14" font-weight="700">권장</text>
+<text x="775" y="1266" fill="#20313E" font-size="21" font-weight="700">멀티CPU와 통신 갱신</text>
+</g></a>
+<path d="M 330,1187 L 1325,1187" stroke="#78838E" fill="none" stroke-width="2" />
+<path d="M 1325,1187 L 1325,1197" stroke="#78838E" fill="none" stroke-width="2" marker-end="url(#arrow)"/>
+<a href="../docs/mitsubishi-track.md"><g>
+<rect x="1150" y="1197" width="350" height="112" rx="3" fill="#FFFFFF" stroke="#CAD2D9"/>
+<rect x="1150" y="1197" width="5" height="112" fill="#B31324"/>
+<text x="1170" y="1224" fill="#B31324" font-size="14" font-weight="700">필수</text>
+<text x="1170" y="1266" fill="#20313E" font-size="21" font-weight="700">정상·경계·고장 시험</text>
+</g></a>
+<path d="M 65,1390 L 1535,1390" stroke="#78838E" fill="none" stroke-width="2" />
+<text x="65" y="1430" fill="#647280" font-size="19" font-weight="400">상자는 학습 주제의 묶음입니다. 세부 선행 조건·작업·완료 기준은 index.html의 주제 상세에서 확인하세요.</text>
+<text x="65" y="1464" fill="#647280" font-size="17" font-weight="400">ISA-88 학습을 위한 원작성 로드맵이며 표준 적합성 인증 또는 검증된 운전 프로그램을 뜻하지 않습니다.</text>
+<text x="65" y="1503" fill="#647280" font-size="16" font-weight="400">자료 확인 기준: 2026.12.04</text>
+</g></svg>

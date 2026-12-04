@@ -1,0 +1,2 @@
+Project,CPU,Firmware,IDE,TaskOrExecutionSetting,Program,RoutineOrFB,Language,Caller,CallCondition,Reads,Writes,Role,CodeLocator,Visibility,ReviewStatus
+교육용가상장치,미정,미정,미정,Cyclic,Sequence,RequestArbitration,미정,Main,주기호출,StartRequest,AcceptedCommand,명령중재,작성필요,Readable,미수행
