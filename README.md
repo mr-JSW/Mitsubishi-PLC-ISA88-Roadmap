@@ -8,15 +8,15 @@
 
 ## 지금 시작하는 순서
 
-1. **[기존 로직 분석](common/existing-logic-analysis.md)**에서 Start 또는 Reset 한 기능을 고릅니다. 서로 다른 개발자의 프로젝트는 각각 분석합니다.
-2. **[공통 기초](common/isa88-foundations.md)**에서 공정, 절차, 장비의 세 모델을 구분합니다.
-3. **[제조사별 단계 문서](docs/track.md)**를 따라 목표, 작업, 산출물과 완료 기준을 확인합니다.
-4. **[Phase 명세](templates/phase-contract.md)**와 **[상태 전환표](templates/state-transitions.csv)**로 구현 전에 규칙을 정합니다.
-5. **[시험표](templates/test-cases.csv)**에서 정상과 오류, 중단, 복귀를 확인합니다.
+1. [기존 로직 분석](common/existing-logic-analysis.md)에서 Start 또는 Reset 한 기능을 고릅니다. 서로 다른 개발자의 프로젝트는 각각 분석합니다.
+2. [공통 기초](common/isa88-foundations.md)에서 공정, 절차, 장비의 세 모델을 구분합니다.
+3. [제조사별 단계 문서](docs/track.md)를 따라 목표, 작업, 산출물과 완료 기준을 확인합니다.
+4. [Phase 명세](templates/phase-contract.md)와 [상태 전환표](templates/state-transitions.csv)로 구현 전에 규칙을 정합니다.
+5. [시험표](templates/test-cases.csv)에서 정상과 오류, 중단, 복귀를 확인합니다.
 
 ## 주제를 눌러 보는 웹 로드맵
 
-저장소의 `Code → Download ZIP`으로 내려받아 압축을 푼 뒤 **[index.html](index.html)**을 브라우저로 엽니다. GitHub의 파일 화면 자체는 HTML 실행 화면이 아닙니다. 별도 설치나 외부 CDN 없이 동작합니다.
+저장소의 `Code → Download ZIP`으로 내려받아 압축을 푼 뒤 [index.html](index.html)을 브라우저로 엽니다. GitHub의 파일 화면 자체는 HTML 실행 화면이 아닙니다. 별도 설치나 외부 CDN 없이 동작합니다.
 
 - 노드를 선택하면 목표, 실습, 산출물, 완료 기준과 공식 자료가 나옵니다.
 - 검색과 필수/권장/선택 필터로 학습 범위를 좁힙니다.
